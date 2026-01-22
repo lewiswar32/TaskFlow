@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Futuristic ToDo Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#00ffea">
+<link rel="apple-touch-icon" href="icon-192.png">
+</head>
+<body>
+
+<canvas id="particleCanvas"></canvas>
+
+<div class="container">
+
+  <header>
+    <h1>Futuristic ToDo Dashboard</h1>
+    <button id="toggleTheme">🌙</button>
+  </header>
+
+  <div id="progressContainer">
+    <div id="progressBar"></div>
+  </div>
+
+  <section class="add-task">
+    <input type="text" id="taskTitle" placeholder="Task title" />
+    <input type="text" id="taskDesc" placeholder="Task description" />
+    <input type="date" id="taskDue" />
+    <select id="taskPriority">
+      <option value="1">High</option>
+      <option value="2" selected>Medium</option>
+      <option value="3">Low</option>
+    </select>
+    <button id="addTaskBtn">Add Task</button>
+  </section>
+
+  <section class="filters">
+    <input type="text" id="searchTask" placeholder="Search tasks..." />
+    <select id="filterStatus">
+      <option value="all">All</option>
+      <option value="done">Done</option>
+      <option value="pending">Pending</option>
+    </select>
+  </section>
+
+  <ul id="taskList"></ul>
+</div>
+
+<script src="app.js"></script>
+<script src="particles.js"></script>
+
+</body>
+</html>

@@ -1,8 +1,8 @@
 {
   "name": "TaskFlow",
   "short_name": "TaskFlow",
-  "description": "A simple, fast, and modern to-do list app to organize your tasks.",
-  "start_url": "/To-do-List/",
+  "description": "A simple, fast, and modern to-do list app to organise your tasks.",
+  "start_url": "/TaskFlow/",
   "display": "standalone",
   "background_color": "#1976d2",
   "theme_color": "#1976d2",
@@ -11,4 +11,3 @@
     { "src": "icon.png", "sizes": "512x512", "type": "image/png" }
   ]
 }
-
